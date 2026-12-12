@@ -1,6 +1,6 @@
-# Filmlook public pages
+# Hullabaloo public pages
 
-Public privacy and support pages for Filmlook, provided by Friday Studios (Pty) Ltd.
+Public privacy and support pages for Hullabaloo, provided by Friday Studios (Pty) Ltd.
 
 - [Privacy policy](https://contextnine.github.io/filmlook-site/privacy.html)
 - [Support](https://contextnine.github.io/filmlook-site/support.html)
